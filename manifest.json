@@ -1,0 +1,16 @@
+{
+  "name": "Kupon Simülatör",
+  "short_name": "Kupon",
+  "start_url": "./index.html",
+  "display": "standalone",
+  "background_color": "#081324",
+  "theme_color": "#081324",
+  "orientation": "portrait",
+  "icons": [
+    {
+      "src": "icons512.png",
+      "sizes": "512x512",
+      "type": "image/png"
+    }
+  ]
+}
